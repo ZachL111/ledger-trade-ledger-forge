@@ -1,0 +1,17 @@
+{
+  "repo": "ledger-trade-ledger-forge",
+  "thresholds": {
+    "signal": 4,
+    "slack": 2,
+    "confidence": 1,
+    "drag": 5,
+    "ship": 208,
+    "watch": 97
+  },
+  "terms": [
+    "spread pressure",
+    "fill risk",
+    "portfolio drift",
+    "quote width"
+  ]
+}
