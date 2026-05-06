@@ -1,0 +1,73 @@
+{
+  "repo": "ledger-trade-ledger-forge",
+  "language": "Zig",
+  "category": "Trading systems",
+  "goal": "Design a Zig verification harness for ledger systems, covering graph analysis, node-edge fixtures, and failure-oriented tests.",
+  "review_model": {
+    "terms": [
+      "spread pressure",
+      "fill risk",
+      "portfolio drift",
+      "quote width"
+    ],
+    "lanes": [
+      "ship",
+      "watch",
+      "hold"
+    ],
+    "score": "signal * 2 + slack + confidence - drag * 3",
+    "purpose": "surface the domain-specific cases that need the most careful review"
+  },
+  "cases": [
+    {
+      "name": "baseline",
+      "focus": "spread pressure",
+      "signal": 73,
+      "slack": 35,
+      "drag": 16,
+      "confidence": 77,
+      "score": 210,
+      "lane": "ship"
+    },
+    {
+      "name": "stress",
+      "focus": "fill risk",
+      "signal": 67,
+      "slack": 36,
+      "drag": 23,
+      "confidence": 78,
+      "score": 179,
+      "lane": "ship"
+    },
+    {
+      "name": "edge",
+      "focus": "portfolio drift",
+      "signal": 54,
+      "slack": 42,
+      "drag": 28,
+      "confidence": 90,
+      "score": 156,
+      "lane": "ship"
+    },
+    {
+      "name": "recovery",
+      "focus": "quote width",
+      "signal": 60,
+      "slack": 27,
+      "drag": 10,
+      "confidence": 68,
+      "score": 185,
+      "lane": "ship"
+    },
+    {
+      "name": "stale",
+      "focus": "spread pressure",
+      "signal": 68,
+      "slack": 27,
+      "drag": 31,
+      "confidence": 50,
+      "score": 120,
+      "lane": "watch"
+    }
+  ]
+}

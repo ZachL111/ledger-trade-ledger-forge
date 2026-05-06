@@ -1,0 +1,6 @@
+name,focus,signal,slack,drag,confidence,score,lane
+baseline,spread pressure,73,35,16,77,210,ship
+stress,fill risk,67,36,23,78,179,ship
+edge,portfolio drift,54,42,28,90,156,ship
+recovery,quote width,60,27,10,68,185,ship
+stale,spread pressure,68,27,31,50,120,watch
